@@ -2,6 +2,8 @@
 
 Fine-tuned `BAAI/bge-m3` with LoRA for domain-specific dense retrieval, on a single consumer GPU (12GB VRAM).
 
+**HF Hub:** [Lzvick/bge-m3-ir-research-lora-v1](https://huggingface.co/Lzvick/bge-m3-ir-research-lora-v1)
+
 ## Config
 
 | Setting | Value |
